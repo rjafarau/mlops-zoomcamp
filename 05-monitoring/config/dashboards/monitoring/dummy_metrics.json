@@ -5,8 +5,8 @@
     "name": "gfrdrrb",
     "namespace": "default",
     "uid": "22f9e5f7-1616-43f3-9c03-033893ea1f4f",
-    "resourceVersion": "1795264726078994",
-    "generation": 1,
+    "resourceVersion": "1795264874953986",
+    "generation": 2,
     "creationTimestamp": "2026-11-21T12:38:46Z",
     "labels": {
       "grafana.app/deprecatedInternalID": "2924907610550272"
@@ -15,9 +15,11 @@
       "grafana.app/createdBy": "access-policy:service",
       "grafana.app/managedBy": "classic-file-provisioning",
       "grafana.app/managerId": "Monitoring Dashboards",
-      "grafana.app/sourceChecksum": "975451b9c2febf037fbfe5df59ddf8e4",
+      "grafana.app/sourceChecksum": "59d6e548f48ea442b875818648e58087",
       "grafana.app/sourcePath": "/etc/grafana/provisioning/dashboards/monitoring/dummy_metrics.json",
-      "grafana.app/sourceTimestamp": "1795259528000",
+      "grafana.app/sourceTimestamp": "1795264842000",
+      "grafana.app/updatedBy": "access-policy:service",
+      "grafana.app/updatedTimestamp": "2026-11-21T12:41:14Z",
       "grafana.app/folder": ""
     }
   },
@@ -416,7 +418,7 @@
       "fiscalYearStartMonth": 0,
       "from": "2026-11-19T07:59:35.804Z",
       "hideTimepicker": false,
-      "timezone": "browser",
+      "timezone": "America/Los_Angeles",
       "to": "2026-11-19T08:16:50.189Z"
     },
     "title": "Dummy Metrics",
