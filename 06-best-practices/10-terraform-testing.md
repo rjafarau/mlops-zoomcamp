@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=YWao0rnqVoI&list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK&index=51"
+video_duration_seconds: 690
 code:
   - label: "Cloud end-to-end test"
     path: code/scripts/test_cloud_e2e.sh
@@ -22,3 +23,7 @@ Set the run ID and stream names, insert a known event, and look at the Lambda an
 ![Invoking the deployed pipeline](images/10-terraform-testing-02-invoke.jpg)
 
 Terraform, the application image, model artifact, and test event are separate dependencies. Record their versions so a failed end-to-end run can be reproduced.
+
+<!-- nav:start -->
+[← Previous: Build an End-to-end Ride Prediction Workflow](09-terraform-pipeline.md) · [Next: CI/CD: Introduction →](11-cicd-introduction.md)
+<!-- nav:end -->

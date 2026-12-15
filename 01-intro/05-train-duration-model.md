@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=iRunifGSHFc&list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK"
+video_duration_seconds: 2456
 code:
   - label: "Duration prediction notebook"
     path: duration-prediction.ipynb
@@ -48,14 +49,18 @@ Fit a linear regression model and measure its error with root mean squared error
 
 ```python
 from sklearn.linear_model import LinearRegression
-from sklearn.metrics import mean_squared_error
+from sklearn.metrics import root_mean_squared_error
 
 model = LinearRegression()
 model.fit(X_train, y_train)
 y_pred = model.predict(X_val)
-rmse = mean_squared_error(y_val, y_pred, squared=False)
+rmse = root_mean_squared_error(y_val, y_pred)
 ```
 
 ![The notebook fitting linear regression and calculating the baseline error](images/05-train-duration-model-03-linear-regression.jpg)
 
 We also try Lasso regression and vary its `alpha` value to compare models. Without recording the run history, it's hard to remember which model produced each result. Module 2 adds that history with MLflow.
+
+<!-- nav:start -->
+[← Previous: Reading Parquet Data](04-read-parquet.md) · [Next: Course Overview →](06-course-overview.md)
+<!-- nav:end -->

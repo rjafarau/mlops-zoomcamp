@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=fytrmPbcLhI&list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK"
+video_duration_seconds: 823
 code:
   - label: "Evidently metric calculation"
     path: evidently_metrics_calculation.py
@@ -36,3 +37,7 @@ The example uses Prefect to run the metric calculation repeatedly. Prefect is ju
 ![Current data prepared for a quality check](images/07-data-quality-03-current-data.jpg)
 
 Choose thresholds with the people who own the model. A warning should trigger investigation, while a hard failure should block a downstream process only when the business risk justifies it.
+
+<!-- nav:start -->
+[← Previous: Dummy Monitoring](06-dummy-monitoring.md) · [Next: Save Grafana Dashboard →](08-save-grafana-dashboard.md)
+<!-- nav:end -->

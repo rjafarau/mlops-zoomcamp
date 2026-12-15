@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=18Lbaaeigek&list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK"
+video_duration_seconds: 1538
 code:
   - label: "Batch scoring code"
     path: batch/score.py
@@ -43,3 +44,7 @@ python score.py \
 ```
 
 ![The scoring script's output fields](images/05-batch-scoring-03-output.jpg)
+
+<!-- nav:start -->
+[← Previous: Streaming: Deploying Models with Kinesis and Lambda](04-streaming-kinesis-lambda.md) · [Next: Batch Scoring with Mage →](06-mage-batch-scoring.md)
+<!-- nav:end -->

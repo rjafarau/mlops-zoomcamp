@@ -1,5 +1,6 @@
 ---
 video_url: "https://www.youtube.com/watch?v=jCNxqXCKh2s&list=PL3MmuxUbc_hIUISrluw_A7wDSmfOhErJK&index=54"
+video_duration_seconds: 1395
 code:
   - label: "Manual deployment steps"
     path: code/scripts/deploy_manual.sh
@@ -23,3 +24,7 @@ Separate the CI and CD responsibilities. CI answers whether the change is safe t
 ![The deployment job commands](images/13-continuous-delivery-02-deploy.jpg)
 
 After deployment, run the end-to-end test from the previous unit and check CloudWatch logs. Keep a rollback plan for both the Lambda image and the Terraform state.
+
+<!-- nav:start -->
+[← Previous: Continuous Integration](12-continuous-integration.md)
+<!-- nav:end -->
